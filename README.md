@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Sakshi 👋
 
-<!--
-**sakshi2025-str/sakshi2025-str** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student  
+🤖 Aspiring GenAI Developer  
+💻 Frontend Developer  
+🌱 Currently learning Generative AI, RAG & LangChain
 
-Here are some ideas to get you started:
+### 🛠️ Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, C++, JavaScript, SQL
+- **Web:** HTML, CSS, JavaScript
+- **GenAI:** LLMs, Prompt Engineering, RAG
+- **Frameworks/APIs:** LangChain, Streamlit, Groq API
+- **Databases:** SQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Projects
+
+- 🤖 **AI Email Writer** – AI-powered application for generating professional emails
+- 📄 **AI Resume Analyzer** – Analyzes resumes against job descriptions and provides feedback
+- 📚 **Document Q&A using RAG** – Question-answering system for PDF documents
+- 🎮 **Hangman Game** – Python-based beginner project
+
+### 📫 Connect with me
+
+[LinkedIn](YOUR_LINKEDIN_LINK)
